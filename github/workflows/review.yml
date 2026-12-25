@@ -1,0 +1,2 @@
+- name: AI-based PR Reviewer & Summarizer with Mistral 8x7B Chat Capabilities
+  uses: Onigam/ai-mistral-pr-reviewer@v0.7
